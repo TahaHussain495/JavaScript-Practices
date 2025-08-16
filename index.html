@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css">
+
+</head>
+<body  class="bg-gray-700">
+
+     <div id="main" class="flex wrap">
+        
+    </div> 
+
+
+<!--     
+    <div id="click" role="button" tabindex="0" onclick="alert('hello')">
+        Click
+    </div>
+    <input type="button" value="Click" onClick="alert('Hello world!');">
+
+    <input type="text" size="30" onblur="this.style.backgroundColor='yellow';">
+
+    <input type="text" size="30" onFocus="makeFieldYellow();" onBlur="makeFieldWhite();">
+ -->
+<!-- 
+
+
+<div class="phones">
+
+    <img onclick="alert('Thanks for purchasing a phone from us')" src="https://d1iv6qgcmtzm6l.cloudfront.net/products/lg_nSMkxEWFcBClBcLesVJ7yhLt2F8p2BZpls7RRUk1.jpg" alt="">
+    <img onclick="alert('Thanks for purchasing a phone from us')" src="https://cdn.cs.1worldsync.com/61/18/6118f04e-94e5-4f7d-9fb0-c9428a50df32.jpg" alt="">
+    <img onclick="alert('Thanks for purchasing a phone from us')" src="https://media-ik.croma.com/prod/https://media.croma.com/image/upload/v1708670560/Croma%20Assets/Communication/Mobiles/Images/243459_0_cvj2b5.png?tr=w-400" alt="">
+
+
+</div> -->
+
+<!-- 
+<table id="studentTable">
+    <thead>
+      <tr>
+        <th>Student ID</th>
+        <th>Name</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+       Example data 
+      <tr><td>1</td><td>Alex</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+      <tr><td>2</td><td>Blake</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+      <tr><td>3</td><td>Casey</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+      <tr><td>4</td><td>Drew</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+      <tr><td>5</td><td>Elliot</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+      <tr><td>6</td><td>Finley</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+      <tr><td>7</td><td>Gray</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+      <tr><td>8</td><td>Harper</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+      <tr><td>9</td><td>Indigo</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+      <tr><td>10</td><td>Jordan</td><td><button onclick="deleteRow(this)">Delete</button></td></tr>
+    </tbody>
+  </table> -->
+    
+
+
+
+
+
+
+
+<!-- 
+<div>  
+
+
+
+<img let id="img" src="https://media.tacdn.com/media/attractions-splice-spp-674x446/0b/e6/66/be.jpg"
+ onmouseover="updateImage()" onmouseout="resetImage()" alt="" >
+
+</div> -->
+
+<!-- 
+
+  <h1>Array of Objects</h1>
+
+  <hr>
+
+  <hr>
+
+<br>
+
+
+<div class="d-flex justify-content-around" id="arr"></div>
+
+
+
+ -->
+
+<!-- <input type="button" value="Enter" onclick="alert('Hello')"   style="background-color: rgb(128, 66, 104); color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer;"> -->
+
+
+<!-- Show a counter in your browser. Counter should increase on click on increase button and decrease on decrease on click on decrease button. And show update counter in you browser  
+what is the mistakes in this code  -->
+
+
+<!-- 
+<div class="counter">
+  <input type="number" id="inputValue" value="1"> 
+  <button id="inc">Increase</button>
+  <button id="dec">Decrease</button>
+</div>
+
+<script>
+let inputValue = document.getElementById('inputValue');
+let inc = document.getElementById('inc');
+let dec = document.getElementById('dec');
+
+let num = 1; // starting value
+
+// Update the input when increase button is clicked
+inc.addEventListener('click', () => {
+  num++;
+  inputValue.value = num;
+});
+
+// Update the input when decrease button is clicked
+dec.addEventListener('click', () => {
+  num--;
+  inputValue.value = num;
+});
+</script>
+ -->
+
+
+<!--  Reading field values -->
+
+<!-- checking email it is enter in input or not -->
+
+ <!-- <input type="text" id="email">
+ <button onclick="checkAddress('email')">Submit</button>
+ 
+ <script>
+ function checkAddress(fieldId) {
+     var val = document.getElementById(fieldId).value;
+     if (val === "") {
+         alert("Email address required.");
+     }
+ }
+ </script> -->
+ 
+
+
+<!-- <div class="main">
+
+  <form id="signupForm" onsubmit="signUp(event)">
+  
+    <input type="text" id="mobileOrEmail" placeholder="Mobile number or email"> <br><br>
+    <input type="password" id="password" placeholder="Password" maxlength="8"> <br> <br>
+    <input type="text" id="fullName" placeholder="Full Name" maxlength="12"> <br> <br>
+    <input type="text" id="username" placeholder="Username" maxlength="5"> <br> <br> <br>
+  
+    <button type="submit" id="sign">Sign up</button>
+  
+  </form>
+  
+  <div id="output"></div>
+  
+  </div>
+  
+  <script>
+  function signUp(event) {
+    event.preventDefault(); // ❗ Stop form from refreshing the page
+  
+    // Get values from inputs
+    const mobileOrEmail = document.getElementById('mobileOrEmail').value;
+    const password = document.getElementById('password').value;
+    const fullName = document.getElementById('fullName').value;
+    const username = document.getElementById('username').value;
+  
+    // Display the values
+    const output = document.getElementById('output');
+    output.innerHTML = `
+      <h2>Signup Details:</h2>
+      <p><strong>Mobile/Email:</strong> ${mobileOrEmail}</p>
+      <p><strong>Password:</strong> ${password}</p>
+      <p><strong>Full Name:</strong> ${fullName}</p>
+      <p><strong>Username:</strong> ${username}</p>
+    `;
+  }
+  </script>
+   -->
+
+
+
+<!-- <p>
+
+<span id="abc">
+  
+  Lorem ipsum dolor sit amet, consectetur adipisicing elit. Soluta laboriosam
+
+  <a id="seles" onclick="expand()" href="Javascript:void(0)" class="more">See more...</a>
+
+</span>
+
+</p> -->
+
+
+<!-- 
+
+<div>
+<p>Hello World</p>
+<p>Hello World</p>
+<p>Hello World</p>
+<p>Hello World</p>
+<p>Hello World</p>
+</div>
+
+<button onclick="changeColor()">Change colour</button> -->
+
+<!-- <h1 id="err"></h1> -->
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
